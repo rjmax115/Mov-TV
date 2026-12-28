@@ -96,7 +96,7 @@ const MOVIE_ITEMS = [
   backdrop: "https://media.themoviedb.org/t/p/w1000_and_h450_multi_faces/5MnVTlHxNq7b3alxoNxp53ocLo3.jpg",
   genres: ["Comedy","Raunchy Comedy"],
   overview: "A cursed princess awakens in the present day, marveling at the new era. Enamored with the architect renovating her former home, she must confront sinister plots and her own long-suppressed passions.",
-  cast: ["nm3089715" ]
+  cast: ["nm3089715", "nm7205759", "nm7078596" ]
 },
   {
   id: "tt2051941",
