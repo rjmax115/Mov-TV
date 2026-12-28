@@ -90,13 +90,13 @@ const MOVIE_ITEMS = [
   title: "Sleeping Beauties",
   originalTitle: "",
   year: 2017,
-  rating: "1",
-  runtime: "1",
-  poster: M+"M/MV5BODUxZTUxYWMtZDBmMS00MzNhLWI4NWEtNTdhNzgxMDJlYmQ0XkEyXkFqcGc@._V1_.jpg",
-  backdrop: "",
-  genres: [],
-  overview: "",
-  cast: []
+  rating: "3.3",
+  runtime: "81",
+  poster: "https://m.media-amazon.com/images/M/MV5BODUxZTUxYWMtZDBmMS00MzNhLWI4NWEtNTdhNzgxMDJlYmQ0XkEyXkFqcGc@._V1_.jpg",
+  backdrop: "https://media.themoviedb.org/t/p/w1000_and_h450_multi_faces/5MnVTlHxNq7b3alxoNxp53ocLo3.jpg",
+  genres: ["Comedy","Raunchy Comedy"],
+  overview: "A cursed princess awakens in the present day, marveling at the new era. Enamored with the architect renovating her former home, she must confront sinister plots and her own long-suppressed passions.",
+  cast: ["nm3089715" ]
 },
 ];
 
