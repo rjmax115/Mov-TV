@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0907">
+<title>الأرشيف — مكتبة أفلام ومسلسلات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a class="logo" href="#" id="logo" data-i18n="logo">الأرشيف</a>
+  <div class="nav-links" id="typeSeg" role="group" aria-label="النوع">
+    <button data-type="all" class="on" data-i18n="home">الرئيسية</button>
+    <button data-type="movie" data-i18n="movies">أفلام</button>
+    <button data-type="tv" data-i18n="series">مسلسلات</button>
+  </div>
+  <div class="nav-tools">
+    <div class="search" id="search">
+      <button class="icon-btn" id="searchBtn" data-i18n-aria="search" aria-label="بحث">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <input id="q" type="search" data-i18n-ph="ph" data-i18n-aria="search" placeholder="أفلام، مسلسلات، ممثلون…" autocomplete="off" aria-label="بحث">
+      <button class="search-clear" id="qClear" aria-label="مسح" hidden>×</button>
+    </div>
+    <button class="lang-btn" id="langBtn" data-i18n="langBtn">EN</button>
+    <button class="filter-btn" id="filterBtn" aria-expanded="false" data-i18n="filter">تصفية</button>
+  </div>
+</nav>
+
+<section class="toolbar" id="toolbar" hidden>
+  <select id="fGenre" data-i18n-aria="genre" aria-label="التصنيف"></select>
+  <select id="fYear" data-i18n-aria="year" aria-label="السنة"></select>
+  <select id="fCast" data-i18n-aria="actor" aria-label="الممثل"></select>
+  <button class="reset" id="fReset" hidden data-i18n="clearAll">مسح الكل</button>
+</section>
+
+<main id="home"></main>
+<main id="results" hidden></main>
+
+<div id="detail" role="dialog" aria-modal="true">
+  <div class="sheet">
+    <button class="close-btn" id="backBtn" data-i18n-aria="close" aria-label="إغلاق">×</button>
+    <div class="player-wrap">
+      <div class="player-frame-wrap"><iframe id="videoPlayer" allowfullscreen allow="autoplay; fullscreen"></iframe></div>
+      <div class="player-label"><span data-i18n="watch">▶ المشاهدة</span><div class="ep-select" id="epSelect"></div></div>
+    </div>
+    <div class="detail-wrap" id="detailInfo"></div>
+    <div class="cast-section" id="castSection"></div>
+  </div>
+</div>
+
+<!-- الترتيب مهم: البيانات أولاً ثم المنطق -->
+<script src="cast.js"></script>
+<script src="tv.js"></script>
+<script src="movie.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
