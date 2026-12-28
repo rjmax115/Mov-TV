@@ -83,7 +83,21 @@ const MOVIE_ITEMS = [
     poster:"https://m.media-amazon.com/images/M/MV5BODkxNTA0MjMzN15BMl5BanBnXkFtZTcwODg5NDcyMQ@@.jpg", backdrop:"",
     genres:["French","Drama"],
     overview:"A woman employs a gay man to spend four nights at her house to watch her when she's \"unwatchable\".",
-    cast:["nm0142972","nm0797382"] }
+    cast:["nm0142972","nm0797382"] },
+  {
+  id: "tt6568188",
+  type: "movie",
+  title: "Sleeping Beauties",
+  originalTitle: "",
+  year: 2017,
+  rating: "1",
+  runtime: "1",
+  poster: M+"M/MV5BODUxZTUxYWMtZDBmMS00MzNhLWI4NWEtNTdhNzgxMDJlYmQ0XkEyXkFqcGc@._V1_.jpg",
+  backdrop: "",
+  genres: [],
+  overview: "",
+  cast: []
+},
 ];
 
 // منطق خاص بالأفلام: المدة + رابط المشاهدة
