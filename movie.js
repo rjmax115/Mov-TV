@@ -1,5 +1,4 @@
 // ===== movie.js — الأفلام =====
-const M = "https://m.media-amazon.com/images/M/";
 const MOVIE_ITEMS = [
   { id:"tt32880540", type:"movie", title:"Zeta", originalTitle:"",
     year:2026, rating:5.8, runtime:133,
@@ -149,7 +148,7 @@ const MOVIE_ITEMS = [
   year: 2014,
   rating: "1",
   runtime: "1",
-  poster: M+"M/MV5BMTk0MDQ3MzAzOV5BMl5BanBnXkFtZTgwNzU1NzE3MjE@._V1_.jpg",
+  poster: "https://m.media-amazon.com/images/M/MV5BMTk0MDQ3MzAzOV5BMl5BanBnXkFtZTgwNzU1NzE3MjE@._V1_.jpg",
   backdrop: "",
   genres: [],
   overview: "",
