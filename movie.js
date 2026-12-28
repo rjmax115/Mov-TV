@@ -140,6 +140,20 @@ const MOVIE_ITEMS = [
   overview: "",
   cast: []
 },
+  {
+  id: "tt2267998",
+  type: "movie",
+  title: "Gone Girl",
+  originalTitle: "",
+  year: 2014,
+  rating: "1",
+  runtime: "1",
+  poster: M+"M/MV5BMTk0MDQ3MzAzOV5BMl5BanBnXkFtZTgwNzU1NzE3MjE@._V1_.jpg",
+  backdrop: "",
+  genres: [],
+  overview: "",
+  cast: []
+},
 ];
 
 // منطق خاص بالأفلام: المدة + رابط المشاهدة
