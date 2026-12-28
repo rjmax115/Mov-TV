@@ -98,6 +98,20 @@ const MOVIE_ITEMS = [
   overview: "A cursed princess awakens in the present day, marveling at the new era. Enamored with the architect renovating her former home, she must confront sinister plots and her own long-suppressed passions.",
   cast: ["nm3089715" ]
 },
+  {
+  id: "tt2051941",
+  type: "movie",
+  title: "Men in Hope",
+  originalTitle: "Muzi v nadeji",
+  year: 2011,
+  rating: "6.9",
+  runtime: "115",
+  poster: "https://m.media-amazon.com/images/M/MV5BMTRkNDJmYmUtN2ZlMC00NGQ1LWFhZjUtMWQyNGQ4NjY0NDQwXkEyXkFqcGc@._V1_.jpg",
+  backdrop: "https://media.themoviedb.org/t/p/w1000_and_h450_multi_faces/eFWMlb1NR4hHu0RZAkhoTyBnl3R.jpg",
+  genres: ["Drama", "Romance", "Comedy],
+  overview: "When a father teaches his son in-law about the perks of cheating, things take unexpected turns...",
+  cast: ["nm2200755","nm0532713","nm2539875","nm0689990"]
+},
 ];
 
 // منطق خاص بالأفلام: المدة + رابط المشاهدة
