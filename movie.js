@@ -140,16 +140,16 @@ const MOVIE_ITEMS = [
   overview: "",
   cast: []
 },
-  {
+{
   id: "tt2267998",
   type: "movie",
   title: "Gone Girl",
   originalTitle: "",
   year: 2014,
-  rating: "1",
-  runtime: "1",
+  rating: "",
+  runtime: "",
   poster: "https://m.media-amazon.com/images/M/MV5BMTk0MDQ3MzAzOV5BMl5BanBnXkFtZTgwNzU1NzE3MjE@._V1_.jpg",
-  backdrop: "",
+  backdrop: "https://media.themoviedb.org/t/p/w1000_and_h450_multi_faces/iWak7wT0j6ycCc8lKr4NBz9c7n5.jpg",
   genres: [],
   overview: "",
   cast: []
