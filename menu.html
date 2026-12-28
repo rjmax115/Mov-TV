@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Stream Player</title>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-navbar" id="appNavbar">
+    <button class="nav-btn" id="navHomeBtn" aria-label="Clear all filters"></button>
+    <button class="nav-btn" id="navAddBtn" aria-label="Add"></button>
+    <button class="nav-btn" id="navLiveBtn" aria-label="Toggle live only filter">
+      <span class="nav-badge" id="navLiveCountBadge" hidden></span>
+    </button>
+    <div class="nav-filter-wrapper">
+      <button class="nav-btn" id="navFilterBtn" aria-label="Gender filter"></button>
+      <div class="nav-filter-dropdown" id="navFilterDropdown" hidden>
+        <button class="nav-filter-option nav-filter-all" id="navFilterAllBtn" aria-label="All genders">All</button>
+        <button class="nav-filter-option" id="navFilterFBtn" aria-label="Female filter"></button>
+        <button class="nav-filter-option" id="navFilterTBtn" aria-label="Trans filter"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="feed-container" id="feed"></div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <div class="bottom-drawer" id="streamDrawer">
+    <div class="drawer-header">
+      <button class="back-btn" id="closeStreamDrawerBtn" aria-label="Close stream list">‹</button>
+      <span class="drawer-title">
+        Select Stream
+        <span class="stream-count-badge" id="streamCountBadge">(0)</span>
+      </span>
+    </div>
+    <div class="stream-list" id="streamList"></div>
+  </div>
+
+  <div class="bottom-drawer" id="qualityDrawer">
+    <div class="drawer-header">
+      <button class="back-btn" id="closeQualityDrawerBtn" aria-label="Close quality menu">‹</button>
+      <span class="drawer-title">Qualité • Avancé</span>
+    </div>
+    <div class="quality-list" id="qualityList"></div>
+  </div>
+
+  <div class="bottom-drawer" id="infoDrawer">
+    <div class="drawer-header">
+      <button class="back-btn" id="closeInfoDrawerBtn" aria-label="Close model info">‹</button>
+      <span class="drawer-title">Model Info</span>
+    </div>
+    <div class="info-content" id="infoContent"></div>
+  </div>
+
+  <!-- dataset is imported here (not inside app.js) and exposed as a global
+       so app.js can consume it without importing Models.js itself. -->
+  <script type="module">
+    import { dataset } from './Models.js';
+    window.dataset = dataset;
+  </script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
