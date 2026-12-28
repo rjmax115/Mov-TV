@@ -1,4 +1,5 @@
 // ===== movie.js — الأفلام =====
+const M = "https://m.media-amazon.com/images/M/";
 const MOVIE_ITEMS = [
   { id:"tt32880540", type:"movie", title:"Zeta", originalTitle:"",
     year:2026, rating:5.8, runtime:133,
