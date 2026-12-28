@@ -67,6 +67,10 @@ const CAST = [
   { id:"nm3354831", nametext:"Damaris Lewis", avatar:M+"MV5BZDNhNzQ3OTAtMGYyNC00Y2YyLThiOWItZWJmNTg4ZTAwOGIzXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
   
 
+  { id:"nm2200755", nametext:"Vica Kerekes", avatar:M+"MV5BY2IxNDcyMmQtODg0MS00ZGM5LWE2YTktMDRiMzhlYzlmMjI4XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm0532713", nametext:"Jiří Macháček", avatar:M+"MV5BMjA0MDM4NjA5Nl5BMl5BanBnXkFtZTcwODQ3NDQ4Mw@@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm2539875", nametext:"Petra Hrebícková", avatar:M+"MV5BOGQzM2U5MTItMTMxYS00YzAzLWEyYWQtYTRjYWVjMWUzNjk5XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm0689990", nametext:"Bolek Polívka", avatar:M+"MV5BZmY2MDJiYTItNDFiNy00MTc3LWJlMTEtNzlkZWQxZTFlNWUzXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 
 
   { id:"nm0142972", nametext:"Amira Casar", avatar:M+"MV5BMTgzOTAyMDg4OF5BMl5BanBnXkFtZTgwNTA5OTExMDI@._V1_QL75_UY280_CR70,0,280,280_.jpg" },
