@@ -109,7 +109,7 @@ const MOVIE_ITEMS = [
   poster: "https://m.media-amazon.com/images/M/MV5BMTRkNDJmYmUtN2ZlMC00NGQ1LWFhZjUtMWQyNGQ4NjY0NDQwXkEyXkFqcGc@._V1_.jpg",
   backdrop: "https://media.themoviedb.org/t/p/w1000_and_h450_multi_faces/eFWMlb1NR4hHu0RZAkhoTyBnl3R.jpg",
   genres: ["Drama", "Romance", "Comedy],
-  overview: "When a father teaches his son in-law about the perks of cheating, things take unexpected turns...",
+  overview: "When a father teaches his son in_law about the perks of cheating, things take unexpected turns...",
   cast: ["nm2200755","nm0532713","nm2539875","nm0689990"]
 },
 ];
