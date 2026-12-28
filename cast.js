@@ -151,6 +151,9 @@ const CAST = [
 { id:"nm13185378", nametext:"Matthew Lamb", avatar:M+"MV5BOGJkZGI5ZDMtOWExMy00MjE0LWEzOGQtNDJhYmY2NjAzMmIyXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 { id:"nm0721332", nametext:"Judy Reyes", avatar:M+"MV5BMTY0NTgzOTMzM15BMl5BanBnXkFtZTcwODUwMTY4MQ@@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 
+  { id:"nm3089715", nametext:"Sarah Hunter", avatar:M+"MV5BODkzYTM4OTItOGE3Ni00N2I4LTkwZjYtZTk0Njg4MGViZDc3XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm7205759", nametext:"Pristine Edge", avatar:M+"MV5BZjA5OWQ0ZjItZjBiOC00ZTEwLWEwMTEtMmM3NTVkMTNjYzcwXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm7078596", nametext:"Aria Alexander", avatar:M+"MV5BMjk3MTIwNjUtMjFhNi00NzgyLWFiNDItOGZjM2FiYmM2ODM4XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 
 ].filter(p => p.nametext);   // نتجاهل الإدخالات الفارغة (أضف أسماءها لتظهر)
 
