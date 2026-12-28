@@ -112,6 +112,20 @@ const MOVIE_ITEMS = [
   overview: "When a father teaches his son in-law about the perks of cheating, things take unexpected turns...",
   cast: ["nm2200755","nm0532713","nm2539875","nm0689990"]
 },
+  {
+  id: "tt4808024",
+  type: "movie",
+  title: "Drakkar",
+  originalTitle: "",
+  year: 2015,
+  rating: "1",
+  runtime: "1",
+  poster: "https://m.media-amazon.com/images/M/MV5BZjVjOTk3YmUtNzM5My00ZWE5LThjMDQtNDdlNjQyY2E3ZTc2XkEyXkFqcGc@._V1_.jpg",
+  backdrop: "https://media.themoviedb.org/t/p/w1000_and_h450_multi_faces/wBMK3wInUV7GhN4QCW8uAgljW19.jpg",
+  genres: [],
+  overview: "",
+  cast: []
+},
 ];
 
 // منطق خاص بالأفلام: المدة + رابط المشاهدة
