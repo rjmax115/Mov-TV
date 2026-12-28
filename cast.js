@@ -103,11 +103,11 @@ const CAST = [
 { id:"nm7327254", nametext:"Asmaa Lazrak", avatar:M+"MV5BMjQxMDc4NDc2MF5BMl5BanBnXkFtZTgwMTcyNjU3NjE@._V1_QL75_UY280_CR119,0,280,280_.jpg" },
 { id:"nm7327255", nametext:"Halima Karaouane", avatar:M+"MV5BMTkyMDg0NjE5MF5BMl5BanBnXkFtZTgwMDcyNjU3NjE@._V1_QL75_UY280_CR119,0,280,280_.jpg" },
 
-  { id:"nm8376906", nametext:"Maddy Hillis", avatar:M+"MV5BZmE3YzMwYTYtMGU4Zi00ZmY3LWI0NjQtYjUwN2MwYWUxNTdhXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
-  { id:"nm4470278", nametext:"Karis Cameron", avatar:M+"MV5BM2QxMDBjZjMtMzNiZS00ODAwLWE3ZWItYTNkOTc3ZjdkNDRmXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
-  { id:"nm2244205", nametext:"Léa Seydoux", avatar:M+"MV5BMjM3MTczNzY1MF5BMl5BanBnXkFtZTgwNjgwODgzNDE@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
-  { id:"nm2650819", nametext:"Adèle Exarchopoulos", avatar:M+"MV5BMTg2NTQ1NDkwNF5BMl5BanBnXkFtZTgwOTA3NDYyMDE@._V1_QL75_UY280_CR70,0,280,280_.jpg" },
-  { id:"nm0000243", nametext:"Denzel Washington", avatar:M+"MV5BMjExMjY5ODYyM15BMl5BanBnXkFtZTgwOTU0OTg0NDM@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+{ id:"nm8376906", nametext:"Maddy Hillis", avatar:M+"MV5BZmE3YzMwYTYtMGU4Zi00ZmY3LWI0NjQtYjUwN2MwYWUxNTdhXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+{ id:"nm4470278", nametext:"Karis Cameron", avatar:M+"MV5BM2QxMDBjZjMtMzNiZS00ODAwLWE3ZWItYTNkOTc3ZjdkNDRmXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+{ id:"nm2244205", nametext:"Léa Seydoux", avatar:M+"MV5BMjM3MTczNzY1MF5BMl5BanBnXkFtZTgwNjgwODgzNDE@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+{ id:"nm2650819", nametext:"Adèle Exarchopoulos", avatar:M+"MV5BMTg2NTQ1NDkwNF5BMl5BanBnXkFtZTgwOTA3NDYyMDE@._V1_QL75_UY280_CR70,0,280,280_.jpg" },
+{ id:"nm0000243", nametext:"Denzel Washington", avatar:M+"MV5BMjExMjY5ODYyM15BMl5BanBnXkFtZTgwOTU0OTg0NDM@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 { id:"nm0000204", nametext:"Natalie Portman", avatar:M+"MV5BNjk1M2RmODAtMjE0Ny00N2U0LWIwNWYtZTAxMDFiMzk1MjU5XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 { id:"nm0000136", nametext:"Johnny Depp", avatar:M+"MV5BZjA3NzZiZDktZjc2My00MzY2LThhOWMtZGFjYzg4ZDI2ZWVmXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 { id:"nm0424060", nametext:"Scarlett Johansson", avatar:M+"MV5BMTM3OTUwMDYwNl5BMl5BanBnXkFtZTcwNTUyNzc3Nw@@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
@@ -151,9 +151,9 @@ const CAST = [
 { id:"nm13185378", nametext:"Matthew Lamb", avatar:M+"MV5BOGJkZGI5ZDMtOWExMy00MjE0LWEzOGQtNDJhYmY2NjAzMmIyXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 { id:"nm0721332", nametext:"Judy Reyes", avatar:M+"MV5BMTY0NTgzOTMzM15BMl5BanBnXkFtZTcwODUwMTY4MQ@@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 
-  { id:"nm3089715", nametext:"Sarah Hunter", avatar:M+"MV5BODkzYTM4OTItOGE3Ni00N2I4LTkwZjYtZTk0Njg4MGViZDc3XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
-  { id:"nm7205759", nametext:"Pristine Edge", avatar:M+"MV5BZjA5OWQ0ZjItZjBiOC00ZTEwLWEwMTEtMmM3NTVkMTNjYzcwXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
-  { id:"nm7078596", nametext:"Aria Alexander", avatar:M+"MV5BMjk3MTIwNjUtMjFhNi00NzgyLWFiNDItOGZjM2FiYmM2ODM4XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+{ id:"nm3089715", nametext:"Sarah Hunter", avatar:M+"MV5BODkzYTM4OTItOGE3Ni00N2I4LTkwZjYtZTk0Njg4MGViZDc3XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+{ id:"nm7205759", nametext:"Pristine Edge", avatar:M+"MV5BZjA5OWQ0ZjItZjBiOC00ZTEwLWEwMTEtMmM3NTVkMTNjYzcwXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+{ id:"nm7078596", nametext:"Aria Alexander", avatar:M+"MV5BMjk3MTIwNjUtMjFhNi00NzgyLWFiNDItOGZjM2FiYmM2ODM4XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 
 ].filter(p => p.nametext);   // نتجاهل الإدخالات الفارغة (أضف أسماءها لتظهر)
 
