@@ -126,6 +126,20 @@ const MOVIE_ITEMS = [
   overview: "",
   cast: []
 },
+  {
+  id: "tt5231812",
+  type: "movie",
+  title: "Staying Vertical",
+  originalTitle: "",
+  year: 2016,
+  rating: "1",
+  runtime: "1",
+  poster: "https://m.media-amazon.com/images/M/MV5BNjJmMDI2YmYtMTYwZC00ZmZjLTkwODItYjZjNzU5OGIxY2NkXkEyXkFqcGc@._V1_.jpg",
+  backdrop: "",
+  genres: [],
+  overview: "",
+  cast: []
+},
 ];
 
 // منطق خاص بالأفلام: المدة + رابط المشاهدة
