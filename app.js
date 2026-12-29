@@ -1,7 +1,7 @@
 
 // ===== app.js — المنطق العام: الصفحة الرئيسية، البحث، الفلاتر، نافذة التفاصيل =====
 
-const EMBED_BASE = "https://vixsrc.to/";
+const EMBED_BASE = "https://vaplayer.ru/embed";
 const $ = id => document.getElementById(id);
 const TYPES = { movie: MOVIE, tv: TV };
 
