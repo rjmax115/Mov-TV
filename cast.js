@@ -71,6 +71,9 @@ const CAST = [
   { id:"nm0532713", nametext:"Jiří Macháček", avatar:M+"MV5BMjA0MDM4NjA5Nl5BMl5BanBnXkFtZTcwODQ3NDQ4Mw@@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
   { id:"nm2539875", nametext:"Petra Hrebícková", avatar:M+"MV5BOGQzM2U5MTItMTMxYS00YzAzLWEyYWQtYTRjYWVjMWUzNjk5XkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
   { id:"nm0689990", nametext:"Bolek Polívka", avatar:M+"MV5BZmY2MDJiYTItNDFiNy00MTc3LWJlMTEtNzlkZWQxZTFlNWUzXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm5896355", nametext:"Anya Taylor-Joy", avatar:M+"MV5BMGZjYzcxNDEtNTU1Yi00Nzc3LTlhZjQtZTUwZDQxNjQ5MDIzXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm1165110", nametext:"Chris Hemsworth", avatar:M+"MV5BOTU2MTI0NTIyNV5BMl5BanBnXkFtZTcwMTA4Nzc3OA@@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
+  { id:"nm9471695", nametext:"Charlee Fraser", avatar:M+"MV5BMTA3ZDk4NTgtNjk3My00ZDJlLTlkMjItNDI2ZjMxMGQ1YjJkXkEyXkFqcGc@._V1_QL75_UX280_CR0,24,280,280_.jpg" },
 
 
   { id:"nm0142972", nametext:"Amira Casar", avatar:M+"MV5BMTgzOTAyMDg4OF5BMl5BanBnXkFtZTgwNTA5OTExMDI@._V1_QL75_UY280_CR70,0,280,280_.jpg" },
