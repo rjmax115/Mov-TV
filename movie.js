@@ -154,6 +154,20 @@ const MOVIE_ITEMS = [
   overview: "",
   cast: []
 },
+  {
+  id: "tt12037194",
+  type: "movie",
+  title: "Furiosa: A Mad Max Saga",
+  originalTitle: "",
+  year: 2024,
+  rating: "7.4",
+  runtime: "148",
+  poster: "https://m.media-amazon.com/images/M/MV5BNTcwYWE1NTYtOWNiYy00NzY3LWIwY2MtNjJmZDkxNDNmOWE1XkEyXkFqcGc@._V1_.jpg",
+  backdrop: "",
+  genres: ["Action Epic","Adventure Epic","Car Action", "Coming-of-Age", "Desert Adventure", "Dystopian Sci-Fi", "Epic", "One-Person Army Action", "Quest","Sci-Fi Epic" ],
+  overview: "After being snatched from the Green Place of Many Mothers, while the tyrants Dementus and Immortan Joe fight for power and control, the young Furiosa must survive many trials as she puts together the means to find her way home.",
+  cast: ["nm5896355", "nm1165110", "nm10752061", "nm0665235", "nm9471695"]
+},
 ];
 
 // منطق خاص بالأفلام: المدة + رابط المشاهدة
