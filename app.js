@@ -1,7 +1,7 @@
 
 // ===== app.js — المنطق العام: الصفحة الرئيسية، البحث، الفلاتر، نافذة التفاصيل =====
 
-const EMBED_BASE = "https://vidlink.pro/embed";
+const EMBED_BASE = "https://vixsrc.to/";
 const $ = id => document.getElementById(id);
 const TYPES = { movie: MOVIE, tv: TV };
 
